@@ -1,0 +1,8 @@
+streamlit>=1.36
+pandas>=2.0
+pypdf>=4.0
+reportlab>=4.0
+google-api-python-client>=2.130
+google-auth>=2.29
+google-auth-oauthlib>=1.2
+google-auth-httplib2>=0.2
